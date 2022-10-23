@@ -10,5 +10,5 @@ Looking at some of the "sample" scripts Autodesk has provided it looks like the 
     import pymxs as mx # pylint: disable=import-error
 
 # Page Index
-1. Intro
+1. [Home](https://github.com/gripreality/pymxs_docs/wiki/)
 2. [Types Of Lights](https://github.com/gripreality/pymxs_docs/wiki/Types-of-Lights)
