@@ -9,3 +9,6 @@ Assuming we use `from pymxs import runtime as rt`
     
     #Assigning them to a list
     sceneObjects = rt.getCurrentSelection()
+
+    #Select All Lights in Scene\
+    rt.select(rt.lights)
