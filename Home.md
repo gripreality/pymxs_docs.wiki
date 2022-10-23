@@ -4,5 +4,5 @@ As Autodesk refuses to create proper documentation for pymxs, I am going to be c
 
 First and foremost, lets get pymxs running in Python. I am using the integrated Script Editor as my IDE for the time being as it seems to have an autofill that helps me find all of the new features of pymxs. 
 
-Looking at some of the "sample" scripts Autodesk has provided it looks like the two things we need are pymxa and runtime (from pymxs import runtime as rt) && (import pymxs as mx).
+Looking at some of the "sample" scripts Autodesk has provided it looks like the two things we need are pymxa and runtime (**from pymxs import runtime as rt**) && (**import pymxs as mx**).
 
