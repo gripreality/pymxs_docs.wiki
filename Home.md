@@ -11,4 +11,4 @@ Looking at some of the "sample" scripts Autodesk has provided it looks like the 
 
 # Page Index
 1. Intro
-2. Lights
+2. [Types Of Lights](https://github.com/gripreality/pymxs_docs/wiki/Types-of-Lights)
