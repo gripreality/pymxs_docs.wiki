@@ -8,7 +8,3 @@ Looking at some of the "sample" scripts Autodesk has provided it looks like the 
 
     from pymxs import runtime as rt # pylint: disable=import-error
     import pymxs as mx # pylint: disable=import-error
-
-# Page Index
-1. [Home](https://github.com/gripreality/pymxs_docs/wiki/)
-2. [Types Of Lights](https://github.com/gripreality/pymxs_docs/wiki/Types-of-Lights)
