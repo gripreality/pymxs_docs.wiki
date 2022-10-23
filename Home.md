@@ -1,4 +1,4 @@
-Welcome to the pymxs_docs wiki!
+# Welcome to the pymxs_docs wiki!
 
 As Autodesk refuses to create proper documentation for pymxs, I am going to be creating a user generated wiki for helping the 3DS Max community utilize this new library. I, like many of you have an affinity for both 3DS Max and Python and use both of these very powerful tools on a daily basis. Now that MaxPlus is defunct we need a way to move forward with the new tools. 
 
