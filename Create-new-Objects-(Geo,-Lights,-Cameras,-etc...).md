@@ -1,8 +1,9 @@
-Types of Lights:
-
+# Types of Lights:
 Assuming we use `from pymxs import runtime as rt`
 
-Photometric Lights
+***
+
+**Photometric Lights**
 * rt.Free_Area()
 * rt.Free_Cylinder()
 * rt.Free_Disc()
@@ -11,6 +12,8 @@ Photometric Lights
 * rt.Free_Linear()
 * rt.Free_Rectangle()
 * rt.Free_Sphere()
+
+**
 
 * rt.Target_Area()
 * rt.Target_Cylinder()
@@ -21,10 +24,23 @@ Photometric Lights
 * rt.Target_Rectangle()
 * rt.Target_Sphere()
 
-VRayLights
+***
 
+**VRayLights**
 
-Standard Lights
+* rt.VRayLight()
+* rt.VRayAmbientLight()
+* rt.VRaySun()
+* rt.VRayIES()
+
+***
+
+**Arnold**
+* rt.Arnold_Light()
+
+***
+
+**Standard Lights**
 
 * rt.Omnilight()
 * rt.Skylight()
