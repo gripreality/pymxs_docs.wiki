@@ -1,4 +1,3 @@
-# Types of Lights:
 Assuming we use `from pymxs import runtime as rt`
 
 ***
