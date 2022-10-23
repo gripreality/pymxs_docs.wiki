@@ -6,6 +6,6 @@ First and foremost, lets get pymxs running in Python. I am using the integrated 
 
 Looking at some of the "sample" scripts Autodesk has provided it looks like the two things we need are pymxa and runtime (**from pymxs import runtime as rt**) && (**import pymxs as mx**).
 
-`from pymxs import runtime as rt # pylint: disable=import-error
-import pymxs as mx # pylint: disable=import-error`
+    from pymxs import runtime as rt # pylint: disable=import-error
+    import pymxs as mx # pylint: disable=import-error
 
