@@ -9,3 +9,6 @@ Looking at some of the "sample" scripts Autodesk has provided it looks like the 
     from pymxs import runtime as rt # pylint: disable=import-error
     import pymxs as mx # pylint: disable=import-error
 
+# Page Index
+1. Intro
+2. Lights
