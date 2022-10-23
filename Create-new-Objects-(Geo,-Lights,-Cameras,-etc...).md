@@ -3,7 +3,8 @@ Assuming we use `from pymxs import runtime as rt`
 
 ***
 
-**Photometric Lights**
+## **Photometric Lights**
+### Free Lights
 * rt.Free_Area()
 * rt.Free_Cylinder()
 * rt.Free_Disc()
@@ -12,9 +13,7 @@ Assuming we use `from pymxs import runtime as rt`
 * rt.Free_Linear()
 * rt.Free_Rectangle()
 * rt.Free_Sphere()
-
-**
-
+### Target Lights
 * rt.Target_Area()
 * rt.Target_Cylinder()
 * rt.Target_Disc()
@@ -26,7 +25,7 @@ Assuming we use `from pymxs import runtime as rt`
 
 ***
 
-**VRayLights**
+## **VRayLights**
 
 * rt.VRayLight()
 * rt.VRayAmbientLight()
@@ -35,12 +34,12 @@ Assuming we use `from pymxs import runtime as rt`
 
 ***
 
-**Arnold**
+## **Arnold**
 * rt.Arnold_Light()
 
 ***
 
-**Standard Lights**
+## **Standard Lights**
 
 * rt.Omnilight()
 * rt.Skylight()
